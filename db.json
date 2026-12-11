@@ -1,0 +1,38 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Getting Started with React.js",
+      "content": "React is a JavaScript library for building user interfaces. Developed by Facebook, it has become one of the most popular front-end libraries in the world. At its core, React uses a component-based architecture, meaning you build your UI by composing small, reusable pieces called components. Each component manages its own state and renders a portion of the UI. React uses a virtual DOM to efficiently update the real DOM, making it blazingly fast. The library's one-way data flow makes debugging much easier, since data always flows in a predictable direction. React hooks, introduced in version 16.8, revolutionised how developers write functional components. With hooks like useState, useEffect, and useContext, you can manage state and side effects without writing class components. The ecosystem around React is massive — tools like React Router for navigation, Redux or Zustand for state management, and Next.js for server-side rendering make it a complete solution for modern web development. Whether you are building a simple to-do app or a complex enterprise dashboard, React gives you the flexibility and power to get the job done efficiently.",
+      "tags": "react, javascript, frontend",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/320px-React-icon.svg.png",
+      "videoUrl": "",
+      "author": "Anadi Sharma",
+      "createdAt": "2026-11-01T09:00:00.000Z",
+      "updatedAt": "2026-11-01T09:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Understanding REST APIs",
+      "content": "A REST API (Representational State Transfer Application Programming Interface) is an architectural style for designing networked applications. REST was defined by Roy Fielding in his 2000 doctoral dissertation and has since become the dominant standard for web services. REST APIs communicate over HTTP using standard methods: GET to retrieve resources, POST to create new ones, PUT or PATCH to update existing resources, and DELETE to remove them. Resources are identified by URLs called endpoints, and data is typically exchanged in JSON format. One of the key principles of REST is statelessness — each request from a client must contain all the information needed to understand the request. The server does not store any session state between requests. This makes REST APIs highly scalable. Other principles include a uniform interface, client-server separation, cacheability, and a layered system architecture. When building a REST API, you should design your endpoints around resources rather than actions. For example, use /posts to refer to a collection of posts and /posts/1 to refer to a specific post. Use HTTP status codes correctly: 200 for success, 201 for created, 400 for bad request, 404 for not found, and 500 for server errors. Tools like Axios, Fetch API, and Postman make it easy to interact with REST APIs from your front-end code.",
+      "tags": "api, rest, http, backend",
+      "imageUrl": "",
+      "videoUrl": "",
+      "author": "Priya Nair",
+      "createdAt": "2026-11-05T11:30:00.000Z",
+      "updatedAt": "2026-11-05T11:30:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "CSS Grid vs Flexbox: When to Use Which",
+      "content": "CSS Grid and Flexbox are both powerful layout systems introduced in modern CSS, but they serve different purposes and excel in different scenarios. Flexbox is a one-dimensional layout model, meaning it handles layout in one direction at a time — either as a row or a column. It's perfect for aligning items within a navigation bar, distributing space among items in a toolbar, or vertically centring content inside a container. Flexbox works from the content outward — you define how the children should behave within the parent. CSS Grid, on the other hand, is a two-dimensional system that lets you work with both rows and columns simultaneously. It's ideal for building overall page layouts, complex card grids, or any design that requires items to align both horizontally and vertically in a structured way. Grid works from the layout inward — you define the structure of the grid on the parent and then place children within it. In practice, the two technologies complement each other beautifully. Use Grid for the macro layout of your page and Flexbox for the micro layout of individual components. For example, you might use Grid to lay out a three-column blog with a sidebar, and Flexbox to align the icon and text within each card. Modern browsers support both fully, so there's no reason not to use them together.",
+      "tags": "css, layout, flexbox, grid, design",
+      "imageUrl": "",
+      "videoUrl": "",
+      "author": "Rahul Mehta",
+      "createdAt": "2026-11-08T14:00:00.000Z",
+      "updatedAt": "2026-11-08T14:00:00.000Z"
+    }
+  ]
+}
+
