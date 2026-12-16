@@ -6,7 +6,7 @@ import './BlogList.css';
 
 export default function BlogList() {
   const { state, dispatch, fetchBlogs } = useBlog();
-  const { blogs, loading, error, searchQuery } = useBlog().state;
+  const { blogs, loading, error, searchQuery } = state;
 
   return (
     <div className="blog-list-container">
@@ -24,7 +24,7 @@ export default function BlogList() {
             <h3 className="error-title">Failed to Load Blogs</h3>
             <p className="error-message">{error}</p>
             <p className="error-hint">
-              Make sure JSON Server is running on port 3001 (<code>npm run server</code>).
+              Ensure the Vite dev server is running so the <code>db.json</code> file-system API is active.
             </p>
             <button className="btn btn-outline btn-retry" onClick={() => fetchBlogs(searchQuery)}>
               ↻ Retry Request

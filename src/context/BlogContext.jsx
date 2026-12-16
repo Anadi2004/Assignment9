@@ -86,7 +86,7 @@ export function BlogProvider({ children }) {
     } catch {
       dispatch({
         type: 'SET_ERROR',
-        payload: 'Unable to reach the JSON Server at http://localhost:3001. Please verify that the mock server is running.',
+        payload: 'Unable to reach the file-system blog API (/api/blogs). Please try again.',
       });
     }
   }, []);
